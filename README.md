@@ -3,7 +3,7 @@
 > Alternative credit scoring for the 250M+ Indians excluded by the formal credit system.
 > No CIBIL, no documents — just UPI patterns + a 10-question behavioral assessment.
 
-This is the **MVP** referenced in `Uco.md` (the BharatScore v2 feature spec, rebranded as **Sakhi**).
+This is the **MVP** referenced in `Uco.md`.
 It implements the three Tier-1 hackathon features end-to-end:
 
 1. **UPI Cash-Flow Parser** — upload a PDF statement, get 8 financial-behavior features in seconds
